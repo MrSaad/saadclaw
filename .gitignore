@@ -1,0 +1,7 @@
+.claude/
+
+node_modules/
+.env
+.sessions/
+
+.DS_Store

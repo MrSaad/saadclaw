@@ -2,9 +2,9 @@
   "name": "saadclaw",
   "version": "1.0.0",
   "description": "",
-  "main": "src/cli.js",
+  "main": "src/repl.js",
   "scripts": {
-    "start": "node src/cli.js",
+    "start": "node src/repl.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
